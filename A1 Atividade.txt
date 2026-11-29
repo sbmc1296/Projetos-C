@@ -1,0 +1,373 @@
+#include <stdio.h>
+
+/*AT 1*/
+
+int hora;
+
+int main() {
+    printf("Digite um número: ");
+    scanf("%i", &hora);
+
+    printf("Considerando esse número em horas inteiras:\nEm minutos, daria %i minutos.", hora*60);
+    return 0;
+}
+
+/*AT 2*/
+
+float largura, comprimento;
+
+int main() {
+    printf("Qual a largura do piso?: ");
+    scanf("%f", &largura);
+    printf("Qual a comprimento do piso?: ");
+    scanf("%f", &comprimento);
+
+    printf("A área do piso em m² é %.2f", largura*comprimento);
+    return 0;
+}
+
+/*AT 3*/
+
+float temp1, temp2;
+
+int main() {
+    printf("Quanto vale a temperatura 1?: ");
+    scanf("%f", &temp1);
+    printf("Quanto vale a temperatura 2?: ");
+    scanf("%f", &temp2);
+
+    printf("A média das duas temperaturas é %.1f", (temp1+temp2)/2);
+    return 0;
+}
+
+/*AT 4*/
+
+int livro, paginas;
+
+int main() {
+    printf("Quantas páginas possúi seu livro?: ");
+    scanf("%i", &livro);
+    printf("Quantas páginas deste livro você já leu?: ");
+    scanf("%i", &paginas);
+
+    if (paginas >0 && paginas <= livro) {
+        printf("Você precisa ler mais %i paginas para completar o livro.", livro-paginas);
+    }
+
+    else {
+        printf("O seu livro não possui esta quantidade de páginas.");
+    }
+  
+    return 0;
+}
+
+/*AT 5*/
+
+int numero;
+
+int main() {
+    printf("Digite um número e eu falarei se ele é par ou ímpar: ");
+    scanf("%i", &numero);
+    
+    if (numero%2==0) {
+        printf("Seu número é par.");
+    }
+
+    else {
+        printf("Seu número é ímpar.");
+    }
+
+    return 0;
+}
+
+/*AT 6*/
+
+int vol_agua;
+
+int main() {
+    printf("Quantos litros tem no reservatório de água?: ");
+    scanf("%i", &vol_agua);
+    
+    if (vol_agua>=20) {
+        printf("Nível suficiente.");
+    }
+
+    else {
+        printf("Repor água.");
+    }
+    return 0;
+}
+
+/*AT 7*/
+
+int velocidade;
+
+int main() {
+    printf("Qual sua velocidade em km/h?: ");
+    scanf("%i", &velocidade);
+    
+    if (velocidade<=30) {
+        printf("Velocidade baixa.");
+    }
+
+    else if (velocidade>=31 && velocidade<=60) {
+        printf("Velocidade média.");
+    }
+        
+    else {
+        if (velocidade>0) {
+            printf("Velocidade alta.");
+        }
+    }
+    return 0;
+}
+
+/*AT 8*/
+
+int reserva, quadra_livre;
+
+int main() {
+    printf("A quadra está livre nesse momento?: ");
+    scanf("%i", &quadra_livre);
+    printf("Você tem um horário reservado para usar a quadra?: ");
+    scanf("%i", &reserva);
+    
+    if (reserva==1 && quadra_livre==1) {
+        printf("Você pode usar a quadra.");
+    }
+   
+    else {
+        printf("Lamento, mas a quadra não está liberada para você.");
+    }
+    return 0;
+}
+
+/*AT 9*/
+
+int telefone, email;
+
+int main() {
+    printf("Você tem seu telefone cadastrado?: ");
+    scanf("%i", &telefone);
+    printf("Você tem seu email cadastrado?: ");
+    scanf("%i", &email);
+    
+    if (telefone==1 || email==1) {
+        printf("Você está cadastrado e pode passar.");
+    }
+   
+    else {
+        printf("Desculpe, mas você não pode entrar agora. Faça algum destes cadastros primeiro.");
+    }
+    return 0;
+}
+
+/*AT 10*/
+
+int opção;
+
+int main() {
+    printf("O que vai fazer hoje?\n(1=Empréstimo, 2=Devolução): ");
+    scanf("%i", &opção);
+
+    switch (opção) {
+        
+        case 1:
+        printf("Você escolheu fazer um empréstimo.");
+        break;
+
+        case 2:
+        printf("Você escolheu fazer uma devolução.");
+        break;
+
+        default:
+        printf("Opção inválida.");
+        break;
+    }
+    return 0;
+}
+
+/*AT 11*/
+
+int i;
+
+int main() {
+    for (i=10; i>=1; i--) {
+        printf("%i\n", i);
+    }
+    printf("A bomba explodiu.");
+    return 0;
+}
+
+/*AT 12*/
+
+int i;
+
+int main() {
+    printf("Os múltiplos de 5 são:\n");
+    
+    for (i=1; i<=10; i++) {
+        printf("%i, ", 5*i);
+    }
+    return 0;
+}
+
+/*AT 13*/
+
+int visitantes, total, i;
+
+int main() {
+    for (i=1; i<=4; i++) {
+        printf("Quantos visitantes apareceram no dia %i?: ", i);
+        scanf("%i", &visitantes);
+        total+=visitantes;
+    }
+    printf("No total, apareceram %i visitantes ao longo desses 4 dias.", total);
+    return 0;
+}
+
+/*AT 14*/
+
+int numero, maior, i;
+
+int main() {
+    for (i=5; i>=1; i--) {
+        printf("Me digite um número (%i números restantes): ", i);
+        scanf("%i", &numero);
+        if (numero>0) {
+            maior++;
+        }
+    }
+    printf("No total, %i desses números são maiores que 0.", maior);
+    return 0;
+}
+
+/*AT 15*/
+
+int paginas, i=1;
+
+int main() {
+        printf("Quantas páginas possui o seu livro?: ");
+        scanf("%i", &paginas);
+    
+        if (paginas>0) {
+            printf("Certo, vamos começar a ler.\n");
+
+            while (i!=(paginas+1)) {
+                printf("Página %i\n", i);
+                i++;
+            }
+            printf("Obrigado pela leitura.");
+        }
+    return 0;
+}
+
+/*AT 16*/
+
+int numero=1, total, soma;
+
+int main() {
+    while (numero!=0) {
+        printf("Digite um número (Digite 0 para terminar): ");
+        scanf("%i", &numero);
+        if (numero!=0) {
+            total++;
+            soma+=numero;    
+        }
+        
+            }
+    if (total!=0 && total>1) {
+        printf("Você digitou %i números.\n", total);
+        printf("A soma de todos os números é %i", soma);
+        }
+
+    else if (total!=0 && total==1) {
+        printf("Você só digitou um número, o número %i", soma);
+    }
+
+    else {
+        printf("Você não digitou nenhum número.");
+    }
+    return 0;
+}
+
+/*AT 17*/
+
+int numero, total, soma;
+
+int main() {
+    while (numero!=1 && numero!=2) {
+        printf("Digite um número qualquer (exceto 1 ou 2): ");
+        scanf("%i", &numero);
+        if (numero!=1 && numero!=2) {
+            printf("Continue assim.\n\n");
+            total++;
+            soma+=numero;
+        }
+        
+            }
+    if (total!=0 && total>1) {
+        printf("Você digitou números %i vezes.\n", total);
+        }
+
+    else if (total!=0 && total==1) {
+        printf("Você só digitou um número, o número %i", soma);
+    }
+
+    else {
+        printf("Você não digitou nenhum número.");
+    }
+    return 0;
+}
+
+/*AT 18*/
+
+int numero, i;
+
+int main() {
+    for (i=1; i<=5; i++) {
+        printf("Digite um número não negativo: ");
+        scanf("%i", &numero);
+        if (numero<0) {
+            continue;
+        }
+        printf("Número digitado: %i\n", numero);
+        }
+    return 0;
+}
+
+/*AT 19*/
+
+int numeros[5]= {};
+int i;
+
+int main() {
+    for (i=1; i<=4; i++) {
+        printf("Digite um número: ");
+        scanf("%i", &numeros[i]);
+        }
+    printf("Os seus números digitados foram:\n");
+    for (i=1; i<=4; i++) {
+        printf("%i, ", numeros[i]);
+    }
+    return 0;
+}
+
+/*AT 20*/
+
+int dobrar(int num) {
+    return num*2;
+}
+int numero;
+
+int main() {
+    printf("Digite um número (entre -1000 e 1000): ");
+    scanf("%i", &numero);
+
+    if (numero>=-1000 && numero<=1000) {
+    printf("o dobro desse número é %i.", dobrar(numero));
+    }
+    
+    return 0;
+}
+
